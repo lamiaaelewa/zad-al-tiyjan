@@ -17,13 +17,13 @@ type Props = {
 /** Inset photo panel with the page title, breadcrumb or intro. */
 export function PageBanner({ title, homeLabel, homeHref, current, intro, image = images.serviceBanner }: Props) {
   return (
-    <div className="px-3 sm:px-5">
-      <div className="on-dark relative mx-auto flex min-h-[360px] max-w-[1400px] items-end overflow-hidden rounded-[32px] bg-ink text-white">
+    <div className="max-sm:-mt-[88px] sm:px-5">
+      <div className="on-dark relative mx-auto flex min-h-[360px] max-w-[1400px] items-end overflow-hidden rounded-[32px] bg-ink max-sm:min-h-[380px] max-sm:rounded-t-none text-white">
         <Parallax>
           <Image src={image} alt="" fill preload unoptimized className="object-cover object-[center_35%] opacity-60" />
         </Parallax>
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-transparent" />
-        <div className="wrap relative pt-24 pb-10 sm:pb-14">
+        <div className="wrap relative pb-8 pt-36 sm:pt-24 sm:pb-14">
           {homeHref && (
             <p className="enter inline-flex flex-wrap items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-[13px] font-semibold backdrop-blur">
               <Link href={homeHref} className="text-lime hover:underline">

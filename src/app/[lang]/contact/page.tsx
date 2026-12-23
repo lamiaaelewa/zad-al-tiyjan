@@ -28,7 +28,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
         labels={{ ...dict.nav, logoAlt: dict.common.logoAlt, language: dict.common.language }}
       />
 
-      <main className="pb-24">
+      <main className="pb-12 sm:pb-24">
         <div className="wrap !max-w-[1080px]">
           <ContactSection t={dict.contactSection} page />
         </div>

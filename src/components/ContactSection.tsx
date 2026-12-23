@@ -7,7 +7,7 @@ import { site } from "@/config/site";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
 const field =
-  "mt-2 w-full rounded-2xl border border-transparent bg-paper px-4 py-3 text-[14px] font-medium text-ink placeholder:font-normal placeholder:text-mist/70 focus:border-teal focus:bg-white focus:outline-none";
+  "mt-2 w-full rounded-2xl border border-transparent bg-paper px-4 py-3 text-[16px] sm:text-[14px] font-medium text-ink placeholder:font-normal placeholder:text-mist/70 focus:border-teal focus:bg-white focus:outline-none";
 
 type Props = {
   t: Dictionary["contactSection"];
@@ -47,21 +47,21 @@ export function ContactSection({ t, compact = false, page = false }: Props) {
   );
 
   const heading = "font-display text-[18px] font-bold";
-  const item = "flex gap-4 rounded-3xl border border-line bg-white p-5";
+  const item = "flex gap-4 rounded-3xl border border-line bg-white p-4 sm:p-5";
   const badge = "flex size-11 shrink-0 items-center justify-center rounded-2xl bg-lime";
 
   return (
-    <section className={page ? "pt-10" : "pt-20"}>
+    <section className={page ? "pt-6 sm:pt-10" : "pt-14 sm:pt-20"}>
       {!compact && (
         <>
           <Title className={`${page ? "enter " : ""}heading text-center`}>{t.title}</Title>
-          <Reveal as="p" delay={0.1} className="mx-auto mt-4 max-w-[660px] text-center text-[16px] leading-8 text-mist">
+          <Reveal as="p" delay={0.1} className="mx-auto mt-4 max-w-[660px] text-center text-[16px] leading-7 sm:leading-8 text-mist">
             {t.subtitle}
           </Reveal>
         </>
       )}
 
-      <div className="mt-10 grid items-start gap-5 md:grid-cols-2">
+      <div className="mt-8 grid items-start gap-3 sm:mt-10 sm:gap-5 md:grid-cols-2">
         <Reveal from="start" className="space-y-3 text-[14px] leading-7">
           <div className={item}>
             <span className={badge}>
@@ -103,7 +103,7 @@ export function ContactSection({ t, compact = false, page = false }: Props) {
           {map}
         </Reveal>
 
-        <Reveal as="form" from="end" delay={0.1} onSubmit={onSubmit} className="space-y-4 rounded-[32px] border border-line bg-white p-6 text-[14px] font-semibold sm:p-8">
+        <Reveal as="form" from="end" delay={0.1} onSubmit={onSubmit} className="space-y-4 rounded-[32px] border border-line bg-white p-5 text-[14px] font-semibold sm:p-8">
           <div className="grid gap-4 sm:grid-cols-2">
             {input("firstName", "text")}
             {input("lastName", "text")}

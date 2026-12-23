@@ -13,12 +13,12 @@ const galleryShape = [
 
 export function AboutIntro({ t }: { t: Dictionary["about"] }) {
   return (
-    <section className="overflow-hidden py-20 lg:py-28">
+    <section className="overflow-hidden py-14 sm:py-20 lg:py-28">
       <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
         <Reveal from="start">
           <span className="eyebrow">{t.eyebrow}</span>
           <h2 className="heading mt-6">{t.title}</h2>
-          <p className="mt-6 max-w-xl text-[17px] leading-8 text-mist">{t.text}</p>
+          <p className="mt-5 max-w-xl text-[16px] leading-7 sm:mt-6 sm:text-[17px] sm:leading-8 text-mist">{t.text}</p>
 
           <ul className="mt-8 border-t border-line">
             {t.points.map((p) => (

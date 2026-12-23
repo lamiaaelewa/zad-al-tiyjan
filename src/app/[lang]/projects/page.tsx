@@ -31,16 +31,16 @@ export default async function ProjectsPage({ params }: PageProps<"/[lang]/projec
         labels={{ ...dict.nav, logoAlt: dict.common.logoAlt, language: dict.common.language }}
       />
 
-      <main className="pb-20">
+      <main className="pb-12 sm:pb-20">
         <PageBanner title={t.title} intro={t.intro} image={images.projects.banner} />
 
-        <div className="wrap mt-16">
+        <div className="wrap mt-10 sm:mt-16">
           <h2 className="heading">{t.galleryTitle}</h2>
           <Gallery
             sources={images.projects.gallery}
             alt={t.imageAlt}
-            className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3"
-            frame="aspect-[3/2] rounded-3xl bg-sand"
+            className="mt-6 grid grid-cols-2 gap-2.5 sm:mt-8 sm:gap-3 md:grid-cols-3 max-sm:[&>:last-child:nth-child(odd)]:col-span-2"
+            frame="aspect-[3/2] rounded-2xl bg-sand sm:rounded-3xl"
             labels={dict.common}
           />
         </div>

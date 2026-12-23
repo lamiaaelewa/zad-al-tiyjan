@@ -36,21 +36,21 @@ export function ServicePage({ lang, dict, t, divider = false }: Props) {
         labels={{ ...dict.nav, logoAlt: dict.common.logoAlt, language: dict.common.language }}
       />
 
-      <main className="pb-20">
+      <main className="pb-12 sm:pb-20">
         <PageBanner title={t.title} homeLabel={t.breadcrumbParent} homeHref={localHref(lang, "services")} current={t.title} />
 
-        <div className="wrap mt-14 grid gap-10 lg:grid-cols-[1fr_320px] lg:gap-14">
+        <div className="wrap mt-10 grid gap-8 sm:mt-14 sm:gap-10 lg:grid-cols-[1fr_320px] lg:gap-14">
           <article>
-            <p className="enter font-display text-[20px] leading-9 [animation-delay:0.25s] sm:text-[22px] sm:leading-10">{t.intro}</p>
+            <p className="enter font-display text-[17px] leading-[1.8] [animation-delay:0.25s] sm:text-[22px] sm:leading-10">{t.intro}</p>
 
-            <div className={`mt-12 space-y-4 ${divider ? "border-t border-line pt-12" : ""}`}>
+            <div className={`mt-8 space-y-3 sm:mt-12 sm:space-y-4 ${divider ? "border-t border-line pt-8 sm:pt-12" : ""}`}>
               {t.sections.map((section, i) => (
-                <Reveal as="section" key={section.title} className="rounded-[28px] border border-line bg-white p-6 sm:p-8">
+                <Reveal as="section" key={section.title} className="rounded-[28px] border border-line bg-white p-5 sm:p-8">
                   <span className="font-display text-sm font-bold text-teal" dir="ltr">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h2 className="mt-2 font-display text-[24px] font-bold">{section.title}</h2>
-                  <p className="mt-3 text-[15px] leading-8 text-mist">
+                  <h2 className="mt-2 font-display text-[21px] font-bold leading-snug sm:text-[24px] sm:leading-normal">{section.title}</h2>
+                  <p className="mt-2 text-[15px] leading-7 sm:mt-3 sm:leading-8 text-mist">
                     <RichText text={section.text} />
                   </p>
                 </Reveal>

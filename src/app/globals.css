@@ -54,6 +54,12 @@ body {
     margin-inline: auto;
     padding-inline: 1.25rem;
   }
+  /* Phones: use more of the screen width. */
+  @media (width < 40rem) {
+    .wrap {
+      padding-inline: 1rem;
+    }
+  }
 
   /* Small label above a heading. */
   .eyebrow {

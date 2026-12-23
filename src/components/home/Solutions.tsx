@@ -24,24 +24,24 @@ export function Solutions({ t, lang }: { t: Dictionary["solutions"]; lang: strin
   ];
 
   return (
-    <section className="py-20">
+    <section className="py-12 sm:py-20">
       <div className="wrap">
-        <div className="grid items-end gap-6 lg:grid-cols-[1.2fr_1fr]">
+        <div className="grid items-end gap-4 sm:gap-6 lg:grid-cols-[1.2fr_1fr]">
           <Reveal as="h2" className="heading max-w-xl">
             {t.title}
           </Reveal>
-          <Reveal as="p" delay={0.1} className="text-[16px] leading-8 text-mist">
+          <Reveal as="p" delay={0.1} className="text-[16px] leading-7 text-mist sm:leading-8">
             {t.subtitle}
           </Reveal>
         </div>
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-3 sm:mt-12 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {t.items.map((title, i) => (
             <Reveal
               as="article"
               key={title}
               delay={(i % 3) * 0.1}
-              className="on-dark group lift relative aspect-[4/5] overflow-hidden rounded-[28px] bg-ink text-white sm:aspect-[5/6]"
+              className="on-dark group lift relative aspect-[16/10] overflow-hidden rounded-[28px] bg-ink text-white sm:aspect-[5/6]"
             >
               <Image
                 src={images.solutions[i].src}

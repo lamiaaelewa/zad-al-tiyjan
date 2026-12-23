@@ -8,22 +8,22 @@ import { contractingHref, eventHref, exhibitionHref } from "@/lib/routes";
 
 export function OurServices({ t, lang }: { t: Dictionary["services"]; lang: string }) {
   return (
-    <section id="services" className="py-20">
+    <section id="services" className="py-12 sm:py-20">
       <div className="wrap">
         <Reveal>
           <span className="eyebrow">{t.eyebrow}</span>
           <h2 className="heading mt-5 max-w-3xl">{t.subtitle}</h2>
         </Reveal>
 
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-5 md:grid-cols-3">
           {t.items.map((item, i) => (
             <Reveal
               as="article"
               delay={i * 0.12}
               key={item.title}
-              className="group lift mx-auto flex w-full max-w-[460px] flex-col rounded-[32px] border border-line bg-white p-3"
+              className="group lift mx-auto flex w-full sm:max-w-[460px] flex-col rounded-[32px] border border-line bg-white p-3"
             >
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[22px] bg-sand">
+              <div className="relative aspect-[16/11] sm:aspect-[4/3] overflow-hidden rounded-[22px] bg-sand">
                 <Image src={images.services[i]} alt={item.title} fill unoptimized className="object-cover transition-transform duration-500 group-hover:scale-105" />
                 <span className="absolute start-3 top-3 rounded-full bg-lime px-3 py-1 font-display text-sm font-bold" dir="ltr">
                   0{i + 1}

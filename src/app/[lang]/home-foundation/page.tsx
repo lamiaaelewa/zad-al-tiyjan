@@ -43,41 +43,41 @@ export default async function HomeFoundationPage({ params }: PageProps<"/[lang]/
         labels={{ ...dict.nav, logoAlt: dict.common.logoAlt, language: dict.common.language }}
       />
 
-      <main className="pt-10 pb-20">
+      <main className="pt-5 pb-14 sm:pt-10 sm:pb-20">
         <div className="wrap">
           <h1 className="sr-only">{t.title}</h1>
-          <p className="enter mx-auto max-w-4xl text-center font-display text-[20px] font-medium leading-9 sm:text-[26px] sm:leading-[1.6]">{t.intro}</p>
-          <div className="enter mt-8 text-center [animation-delay:0.15s]">
+          <p className="enter mx-auto max-w-4xl text-center font-display text-[17px] font-medium leading-[1.75] sm:text-[26px] sm:leading-[1.6]">{t.intro}</p>
+          <div className="enter mt-6 text-center sm:mt-8 [animation-delay:0.15s]">
             <a href={site.homeFoundationProfileUrl} className="btn btn-lime">
               <FaRegFile aria-hidden />
               {t.profileButton}
             </a>
           </div>
 
-          <div className="my-10">
+          <div className="my-7 sm:my-10">
             <Divider />
           </div>
 
           <HomeFoundationGallery tabs={t.tabs} labels={dict.common}>
             <div>
-              <Reveal as="h2" className="heading">
+              <Reveal as="h2" className="heading max-sm:px-2">
                 {t.whatWeDoTitle}
               </Reveal>
-              <p className="mt-4 max-w-[820px] text-[16px] leading-8 text-mist">
+              <p className="mt-3 max-w-[820px] text-[16px] leading-7 max-sm:px-2 sm:mt-4 sm:leading-8 text-mist">
                 <RichText text={t.whatWeDoText} />
               </p>
 
-              <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mt-6 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
                 {t.services.map((s, i) => (
-                  <Reveal as="article" delay={(i % 3) * 0.1} key={s.title} className="lift rounded-3xl bg-paper p-7">
+                  <Reveal as="article" delay={(i % 3) * 0.1} key={s.title} className="lift rounded-3xl bg-paper p-5 sm:p-7">
                     <span aria-hidden className="block h-1.5 w-10 rounded-full bg-teal" />
-                    <h3 className="mt-5 font-display text-[19px] font-bold leading-snug">{s.title}</h3>
-                    <p className="mt-3 text-[14px] leading-7 text-mist">{s.text}</p>
+                    <h3 className="mt-4 font-display text-[19px] sm:mt-5 font-bold leading-snug">{s.title}</h3>
+                    <p className="mt-2 text-[15px] leading-7 sm:mt-3 sm:text-[14px] text-mist">{s.text}</p>
                   </Reveal>
                 ))}
               </div>
 
-              <Reveal className="on-dark mt-10 rounded-[28px] bg-ink p-7 text-white sm:p-10">
+              <Reveal className="on-dark mt-3 rounded-[28px] bg-ink p-5 sm:mt-10 text-white sm:p-10">
                 <h2 className="font-display text-[24px] font-bold text-lime sm:text-[30px]">{t.whyTitle}</h2>
                 <ul className="mt-6 grid gap-4 sm:grid-cols-2">
                   {t.why.map((item) => (
@@ -90,7 +90,7 @@ export default async function HomeFoundationPage({ params }: PageProps<"/[lang]/
             </div>
           </HomeFoundationGallery>
 
-          <div className="mt-20">
+          <div className="mt-10 sm:mt-20">
             <Divider />
           </div>
         </div>

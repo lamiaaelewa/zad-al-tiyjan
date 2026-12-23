@@ -32,7 +32,7 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
         labels={{ ...dict.nav, logoAlt: dict.common.logoAlt, language: dict.common.language }}
       />
 
-      <main className="pb-20">
+      <main className="pb-12 sm:pb-20">
         <PageBanner
           title={t.title}
           homeLabel={t.breadcrumbHome}

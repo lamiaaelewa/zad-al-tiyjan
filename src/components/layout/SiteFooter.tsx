@@ -34,10 +34,10 @@ const arrow = "size-3 -translate-x-1 text-lime opacity-0 transition group-hover:
 export function SiteFooter({ t, lang, logoAlt }: { t: Dictionary["footer"]; lang: string; logoAlt: string }) {
   return (
     <footer className="on-dark mt-3 rounded-t-[40px] bg-ink text-white">
-      <div className="wrap grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:gap-10">
-        <Reveal>
+      <div className="wrap grid grid-cols-2 gap-x-6 gap-y-10 py-12 sm:gap-12 sm:py-16 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:gap-10">
+        <Reveal className="max-sm:col-span-2">
           <Image {...images.brand.logo} alt={logoAlt} className="logo-light h-auto w-32" />
-          <p className="mt-5 max-w-sm text-[15px] leading-7 text-white/70">{t.about}</p>
+          <p className="mt-5 max-w-sm text-[15px] max-sm:max-w-none leading-7 text-white/70">{t.about}</p>
           <ul className="mt-7 flex gap-2.5">
             {socials.map(({ href, label, Icon }) => (
               <li key={label}>
@@ -81,7 +81,7 @@ export function SiteFooter({ t, lang, logoAlt }: { t: Dictionary["footer"]; lang
           </ul>
         </Reveal>
 
-        <Reveal delay={0.3}>
+        <Reveal delay={0.3} className="max-sm:col-span-2">
           <a href={site.companyProfileUrl} className="btn btn-lime w-full">
             <FaRegFile aria-hidden />
             {t.companyProfile}

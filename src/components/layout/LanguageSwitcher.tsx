@@ -29,7 +29,7 @@ export function LanguageSwitcher({ lang, label, closeLabel }: Props) {
         aria-haspopup="dialog"
         aria-expanded={open}
         onClick={() => setOpen(true)}
-        className="flex items-center gap-1.5 text-[13px] font-semibold text-white transition-colors hover:text-lime"
+        className="flex items-center gap-1.5 py-2 text-[13px] font-semibold text-white transition-colors hover:text-lime"
       >
         <Flag className="h-[14px] w-[21px] rounded-[3px]" />
         <span>{localeInfo[current].label}</span>

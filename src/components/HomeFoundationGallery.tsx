@@ -18,7 +18,7 @@ export function HomeFoundationGallery({ tabs, labels, children }: Props) {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div role="tablist" className="mx-auto flex w-fit max-w-full flex-wrap justify-center gap-1.5 rounded-[32px] bg-sand p-2">
+      <div role="tablist" className="mx-auto grid max-w-full grid-cols-2 gap-1.5 rounded-[32px] sm:flex sm:w-fit sm:flex-wrap sm:justify-center bg-sand p-2">
         {(Object.keys(tabs) as TabKey[]).map((key) => (
           <button
             key={key}
@@ -26,7 +26,7 @@ export function HomeFoundationGallery({ tabs, labels, children }: Props) {
             role="tab"
             aria-selected={key === active}
             onClick={() => setActive(key)}
-            className={`relative isolate rounded-full px-5 py-2.5 text-[15px] font-semibold transition-colors duration-300 ${
+            className={`relative isolate rounded-full px-2 py-2.5 text-[15px] sm:px-5 font-semibold transition-colors duration-300 ${
               key === active ? "text-lime" : "text-ink hover:bg-white"
             }`}
           >
@@ -44,12 +44,12 @@ export function HomeFoundationGallery({ tabs, labels, children }: Props) {
         ))}
       </div>
 
-      <div role="tabpanel" className="mt-8 rounded-[36px] border border-line bg-white p-4 pt-10 sm:p-10">
+      <div role="tabpanel" className="mt-5 rounded-[36px] border border-line bg-white p-3 pt-8 sm:mt-8 sm:p-10">
         {children}
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={active}
-            className="mt-12"
+            className="mt-6 sm:mt-12"
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}
@@ -58,8 +58,8 @@ export function HomeFoundationGallery({ tabs, labels, children }: Props) {
             <Gallery
               sources={images.homeFoundation[active]}
               alt={tabs[active]}
-              className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-              frame="aspect-[3/2] rounded-3xl bg-sand"
+              className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 max-sm:[&>:last-child:nth-child(odd)]:col-span-2"
+              frame="aspect-[3/2] rounded-2xl bg-sand sm:rounded-3xl"
               labels={labels}
             />
           </motion.div>

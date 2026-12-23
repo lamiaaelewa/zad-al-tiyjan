@@ -5,8 +5,8 @@ const cardStyle = ["bg-lime text-ink", "bg-white text-ink", "bg-teal text-white"
 
 export function WhyChooseUs({ t }: { t: Dictionary["whyChooseUs"] }) {
   return (
-    <section className="px-3 py-10 sm:px-5">
-      <div className="on-dark mx-auto max-w-[1400px] rounded-[40px] bg-ink py-16 text-white lg:py-24">
+    <section className="py-6 sm:px-5 sm:py-10">
+      <div className="on-dark mx-auto max-w-[1400px] rounded-[40px] bg-ink py-12 sm:py-16 text-white lg:py-24">
         <div className="wrap">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
             <Reveal className="lg:sticky lg:top-40 lg:self-start">
@@ -16,7 +16,7 @@ export function WhyChooseUs({ t }: { t: Dictionary["whyChooseUs"] }) {
 
             <ol>
               {t.items.map((item, i) => (
-                <Reveal as="li" key={item.title} delay={0.08 * i} className="flex gap-5 border-t border-white/12 py-7 sm:gap-8">
+                <Reveal as="li" key={item.title} delay={0.08 * i} className="flex gap-4 border-t border-white/12 py-5 sm:py-7 sm:gap-8">
                   <span className="font-display text-3xl font-bold text-lime sm:text-4xl" dir="ltr">
                     0{i + 1}
                   </span>
@@ -29,9 +29,9 @@ export function WhyChooseUs({ t }: { t: Dictionary["whyChooseUs"] }) {
             </ol>
           </div>
 
-          <div className="mt-14 grid gap-4 md:grid-cols-3">
+          <div className="mt-8 grid gap-3 sm:mt-14 sm:gap-4 md:grid-cols-3">
             {t.cards.map((card, i) => (
-              <Reveal delay={i * 0.12} key={card.title} className={`lift flex min-h-[230px] flex-col justify-between gap-8 rounded-[28px] p-7 ${cardStyle[i]}`}>
+              <Reveal delay={i * 0.12} key={card.title} className={`lift flex flex-col justify-between gap-3 rounded-[28px] p-6 sm:min-h-[230px] sm:gap-8 sm:p-7 ${cardStyle[i]}`}>
                 <h3 className="font-display text-[26px] font-bold">{card.title}</h3>
                 <p className="text-[15px] font-medium leading-7">{card.text}</p>
               </Reveal>

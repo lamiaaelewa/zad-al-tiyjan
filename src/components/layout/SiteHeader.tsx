@@ -104,7 +104,7 @@ export function SiteHeader({ lang, nav, labels }: Props) {
         <AnimatePresence>
           {menuOpen && (
             <motion.nav
-              className="on-dark absolute inset-x-5 top-full max-h-[calc(100svh-132px)] overflow-y-auto rounded-3xl bg-ink text-white shadow-2xl lg:hidden"
+              className="on-dark absolute inset-x-4 sm:inset-x-5 top-full max-h-[calc(100svh-132px)] overflow-y-auto rounded-3xl bg-ink text-white shadow-2xl lg:hidden"
               aria-label={labels.mainMenu}
               initial={{ opacity: 0, transform: reduce ? "translateY(0px)" : "translateY(-12px)" }}
               animate={{ opacity: 1, transform: "translateY(0px)" }}
