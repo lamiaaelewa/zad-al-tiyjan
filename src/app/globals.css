@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @source "../app";
 
+/* Laptop screens (large desktop monitors from 1920px keep their own layout). */
+@custom-variant laptop (@media (64rem <= width < 120rem));
+
 /*
  * "Studio Petrol": deep petrol green, warm limestone and electric lime.
  * Change the colours here and the whole site follows.

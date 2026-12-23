@@ -4,8 +4,8 @@ import type { Dictionary } from "@/i18n/dictionaries/en";
 
 export function Hero({ t }: { t: Dictionary["hero"] }) {
   return (
-    <section className="max-sm:-mt-[88px] sm:px-5">
-      <div className="on-dark relative mx-auto flex h-[calc(100svh-136px)] max-h-[860px] min-h-[500px] max-w-[1400px] items-end overflow-hidden rounded-[32px] max-sm:h-[78svh] max-sm:max-h-[680px] max-sm:min-h-[520px] max-sm:rounded-t-none bg-ink text-white">
+    <section className="max-sm:-mt-[88px] sm:px-5 laptop:px-0">
+      <div className="on-dark relative mx-auto flex h-[calc(100svh-136px)] max-h-[860px] min-h-[500px] max-w-[1400px] items-end overflow-hidden rounded-[32px] max-sm:h-[calc(100svh-36px)] max-sm:max-h-none max-sm:min-h-[520px] max-sm:rounded-t-none bg-ink text-white laptop:h-[calc(100svh-132px)] laptop:max-h-none laptop:min-h-[420px] laptop:max-w-none laptop:rounded-none">
         <Parallax>
           <video
             className="absolute inset-0 size-full object-cover"
@@ -21,10 +21,10 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
         </Parallax>
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/10" />
 
-        <div className="wrap relative pb-8 sm:pb-14 lg:pb-20">
+        <div className="wrap relative pb-20 sm:pb-14 lg:pb-20 laptop:pb-[min(5rem,9svh)]">
           <h1 className="font-display font-bold tracking-tight">
             <span className="enter inline-block rounded-full bg-lime px-4 py-1.5 text-[15px] text-ink sm:text-lg">{t.lineOne}</span>
-            <span className="enter mt-4 block max-w-4xl text-[min(13.5vw,72px)] leading-[1.04] [animation-delay:0.15s] sm:text-7xl lg:text-[92px]">
+            <span className="enter mt-4 block max-w-4xl text-[min(13.5vw,72px)] leading-[1.04] [animation-delay:0.15s] sm:text-7xl lg:text-[92px] laptop:text-[min(92px,11svh)]">
               {t.lineTwo}
             </span>
           </h1>
